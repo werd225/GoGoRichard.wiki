@@ -1,6 +1,6 @@
-In the beginning, a cosmic entity known as "Father" created the Heavens and Earth.
+In the beginning, a cosmic entity known as "Father" created Heaven and Earth. 
 
-For aeons, he ruled over Mankind from his palace in Heaven and life on Earth was peaceful.
+For aeons, he ruled over Mankind from his palace in Heaven and life on Earth was peaceful. 
 
 That was, until one of his sons, Akohm, gave Humanity the Flame of Eden, the power of knowledge and free will.
 
