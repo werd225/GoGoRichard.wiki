@@ -24,7 +24,7 @@ _**AKOHM** shoots a ball of flame at a nearby **GOAT**._
 [Excited grunting]
 
 **AKOHM**  
-I hath given thee more than just flame. I hath given thee the power of the Gods. Use it well.
+I hath given thee more than just flame. I hath given thee the power of the Gods. The power of your own will. Use it well.
 
 _**AKOHM** fades away._
 
