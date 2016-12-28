@@ -1,4 +1,4 @@
-## **I.**
+## **I. PROMETHEUS**
 
 **EXT. PRIMEVAL FIELDS - NIGHT**
 
@@ -28,7 +28,7 @@ I hath given thee more than just flame. I hath given thee the power of the Gods.
 
 _**AKEEM** fades away._
 
-## **II.**
+## **II. PHARAOH AKEEMOTEP**
 
 **EXT. ANCIENT EGYPT - DAY**
 
