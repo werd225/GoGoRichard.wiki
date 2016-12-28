@@ -37,7 +37,7 @@ ANCIENT EGYPT
 
 **INT. THRONE ROOM**
 
-_**PHARAOH AKEEMOTEP** sits in his throne. A **NERVOUS ADVISOR** stands next to him._
+_**PHARAOH** sits in his throne. A **NERVOUS ADVISOR** stands next to him._
 
 **NERVOUS ADVISOR**  
 Pharaoh Akeemotep, a man wishes to speak with you, he says his name is…
@@ -58,6 +58,21 @@ Are Gods not to be worshipped?
 **HOODED FIGURE**  
 I expected better from you... Brother...
 
-_The **HOODED FIGURE** disrobes and reveals his identity as **RICHARD**_
+_The **HOODED FIGURE** disrobes and reveals his identity as **RA-CHARD**_
 
-**AKEEM**
+**PHARAOH AKEEMOTEP**  
+I knew this day would come.
+
+**RA-CHARD**  
+I will stand for your tyranny no longer. Let my people go.
+
+_**PHARAOH AKEEMOTEP** rises from his throne and takes off his **Egyptian Crown Ting,** revealing the Ohm symbol on his forehead.**_
+
+**PHARAOH AKEEMOTEP**  
+Father made a mistake. Humanity is MY birthright, not yours!
+
+**RA-CHARD**  
+Father did not create Mankind to enslave them. 
+
+**PHARAOH AKEEMOTEP**  
+
