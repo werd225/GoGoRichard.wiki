@@ -1,4 +1,4 @@
-In the beginning, a cosmic entity known as "Father" created Heaven and Earth. 
+In the beginning, a cosmic entity known as "Father" created Heaven and Earth. From the clay of the Earth, he created man, and from his own blood, he created his sons, Ra-Chard and Akohm.
 
 For aeons, he ruled over Mankind from his palace in Heaven and life on Earth was peaceful. 
 
