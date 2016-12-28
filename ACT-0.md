@@ -1,54 +1,56 @@
-ACT 0: TALE AS OLD AS TIME
+**ACT 0: TALE AS OLD AS TIME**
 
-EXT. PRIMEVAL FIELDS - NIGHT
+**EXT. PRIMEVAL FIELDS - NIGHT**
 
-TEXT: 10,000 YEARS BC
+**TEXT:**  
+10,000 YEARS BC
 
-A CAVEMAN plays with bones in the dirt. AKEEM fades in. He is hench, naked, and glowing blue like Doctor Manhattan, and floating 10ft in the air.
+_A **CAVEMAN** plays with bones in the dirt. **AKEEM** fades in. He is hench, naked, and glowing blue like Doctor Manhattan, and floating 10ft in the air._
 
 **CAVEMAN**  
 [Snarls aggressively]
 
-AKEEM  
+**AKEEM**  
 Fear me not. See now my hand, I bringeth thee knowledge.
 
-We see AKEEM’S HAND. A flame appears in his palm.
+_We see **AKEEM’S HAND**. A flame appears in his palm._
 
-CAVEMAN  
+**CAVEMAN**  
 [Intrigued grunting]
 
-AKEEM shoots flame at a nearby GOAT.
+_**AKEEM** shoots flame at a nearby **GOAT**._
 
-CAVEMAN  
+**CAVEMAN**  
 [Excited grunting]
 
-AKEEM  
+**AKEEM**  
 I hath given thee more than just flame. I hath given thee the power of the Gods. Use it well.
 
-AKEEM fades away.
+_**AKEEM** fades away._
 
-EXT. ANCIENT EGYPT - DAY
+**EXT. ANCIENT EGYPT - DAY**
 
-TEXT: ANCIENT EGYPT
+**TEXT:**  
+ANCIENT EGYPT
 
-INT. THRONE ROOM
+**INT. THRONE ROOM**
 
-AKEEM sits in his throne. A NERVOUS ADVISOR stands next to him.
+_**AKEEM** sits in his throne. A **NERVOUS ADVISOR** stands next to him._
 
-NERVOUS ADVISOR  
+**NERVOUS ADVISOR**  
 Pharaoh Akeem, a man wishes to speak with you, he says his name is…
 
-NERVOUS ADVISOR leans in and whispers in AKEEM’S ear.
+_**NERVOUS ADVISOR** leans in and whispers in **AKEEM’S** ear._
 
-AKEEM  
+**AKEEM**  
 Send him in.
 
-A HOODED FIGURE holding a wooden staff enters the throne room.
+_A **HOODED FIGURE** holding a wooden staff enters the throne room._
 
-HOODED FIGURE  
+**HOODED FIGURE**  
 I can see you have made quite the life of luxury for yourself here, being worshipped by mankind.
 
-AKEEM  
+**AKEEM**  
 I have merely claimed my birthright. They treat me as a King because that is what I am.
 
-HOODED FIGURE  
+**HOODED FIGURE**  
