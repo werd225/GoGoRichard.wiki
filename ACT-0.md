@@ -6,7 +6,7 @@ TEXT: 10,000 YEARS BC
 
 A CAVEMAN plays with bones in the dirt. AKEEM fades in. He is hench, naked, and glowing blue like Doctor Manhattan, and floating 10ft in the air.
 
-CAVEMAN  
+**CAVEMAN**  
 [Snarls aggressively]
 
 AKEEM  
