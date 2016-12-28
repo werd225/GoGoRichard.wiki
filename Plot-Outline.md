@@ -1,6 +1,6 @@
-In the beginning, a cosmic entity known as "Father" created Heaven and Earth. From the clay of Earth, he created man, and from his own blood, he created his sons, Ra-Chard and Akohm.
+In the beginning, a cosmic entity known as "Father" created Heaven and Earth. From the clay of Earth, he created Humanity, and from his own blood, he created his sons, Ra-Chard and Akohm.
 
-For aeons, he ruled over Mankind from his palace in Heaven and life on Earth was peaceful. 
+For aeons, they ruled over Mankind from his palace in Heaven and life on Earth was peaceful. 
 
 That was, until one of his sons, Akohm, gave Humanity the Flame of Eden, the power of knowledge and free will.
 
