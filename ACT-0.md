@@ -1,6 +1,4 @@
-## **ACT 0: TALE AS OLD AS TIME**
-
-### **I.**
+## **I.**
 
 **EXT. PRIMEVAL FIELDS - NIGHT**
 
@@ -30,7 +28,7 @@ I hath given thee more than just flame. I hath given thee the power of the Gods.
 
 _**AKEEM** fades away._
 
-### **II.**
+## **II.**
 
 **EXT. ANCIENT EGYPT - DAY**
 
