@@ -27,7 +27,7 @@ Keep it mysterious
 
 **Episode 6: Descent into the Dragon's Lair**
 
-**Episode 7: The Final Battle. A Hero's Sacrifice.
+**Episode 7: The Final Battle. A Hero's Sacrifice.**
 
 ## **ACT 3: REBIRTH**
 
