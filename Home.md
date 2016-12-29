@@ -1,5 +1,4 @@
-# Iku! Iku! Richādo: Mai bogusutandādo raifu  
-# 行く！ 行く！ リチャード：マイ・ボグスタンダード・ライフ
+# Iku! Iku! Richādo: Mai bogusutandādo raifu  行く！ 行く！ リチャード：マイ・ボグスタンダード・ライフ
 
 ## The Greatest Visual Novel Ever Made™
 
