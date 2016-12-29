@@ -2,7 +2,11 @@
 
 ## **CHARACTERS:**
 
-**AKOHM:** Akohm is the first incarnation
+**AKOHM:** Akohm is a powerful cosmic being who wishes to 
+
+**RA-CHARD:**
+
+
 
 ## **PROLOGUE**
 
