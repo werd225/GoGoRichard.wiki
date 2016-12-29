@@ -11,6 +11,9 @@ Stand Powers: The Pied Piper
 Reuben:  
 Stand Powers: Tie Me Kangaroo Down Sport
 
+Daniel:  
+Stand Powers: Semantics Over Heaven
+
 ## **PROLOGUE**
 
 ## **ACT I: LIFE**
