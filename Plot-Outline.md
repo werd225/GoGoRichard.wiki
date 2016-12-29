@@ -17,7 +17,7 @@ The group play 40/40 in the rain and they are struck by lightning but are miracu
 In Music class the Summer Concert is announced by the teacher. The teacher asks the new kid, Richard if he plays any instrument and Richard spergs out while giving an answer because Katherine is looking at him.  
 After class Katherine asks Richard if he wants to come "practice" with her but just as he is about to answer Reuben appears and asks if he wants to come practice one-on-one 40/40.  
 The player must choose between a romance scene with Katherine or Reuben.  
-After school, Akeem is ambushed by Polish Mobsters
+After school, Akeem is ambushed by Polish Mobsters who try to stuff him into a bin but he discovers his powers and merks dem
 
 **Episode 3: Refusal of the Call & Meeting the Mentor**  
 On the way to school the next day Richard bumps into Katherine. They talk about Bleach.  
