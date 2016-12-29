@@ -1,4 +1,4 @@
-# Iku! Iku! Richādo: Mai bogusutandādo raifu  行く！ 行く！ リチャード：マイ・ボグスタンダード・ライフ
+# Go! Go! Richard: My Bog Standard Life [行く！ 行く！ リチャード：マイ・ボグスタンダード・ライフ]
 
 ## The Greatest Visual Novel Ever Made™
 
