@@ -8,11 +8,11 @@
 
 **Episode 1: The Ordinary World**  
 Establish the character of Richard  
-Begin with normality, slice of life elements 
+Begin with normality, slice of life elements  
+Introduce Akeem  
 
 **Episode 2: Call to Adventure**  
 Introduce Katherine and the Summer Concert  
-Introduce Akeem
 
 **Episode 3: Refusal of the Call & Meeting the Mentor**
 
