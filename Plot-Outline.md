@@ -38,7 +38,7 @@ After school Akeem threatens Reuben for taking his place in triple science.
 At home, Richard plays the flute and discovers his Pied Pier stand because he hypnotises his cat.
 
 **Episode 4: Crossing the Threshold**  
-In the dead of night, Akeem ambushes Reuben 
+In the dead of night, Akeem ambushes Reuben. Akeem makes his intentions known and Reuben reveals that he has a stand with the ability to stop time, so Akeem would be able to do nothing to him. Akeem charges him and Reuben uses his stand Tie Me Kangaroo Down Sport to stop time. Reuben injures Akeem and time resumes. Akeem begins laughing maniacally and Reuben asks him what's so funny. Akeem reveals that he already threw Wesley Snipes hours before their confrontation. Wesley Snipes impales Reuben from behind before he has a chance to summon his stand. Akeem steals his stand.
 Everyone shows up to school except Reuben. Akeem says he told him he had to go back to New Zealand.  
 
 
