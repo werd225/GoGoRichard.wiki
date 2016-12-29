@@ -10,8 +10,7 @@ Introduce Katharine and the Summer Concert - Call to Adventure
 Introduce Akeem  
 "I recognise his face, but I can't remember where from..."  
 Keep it mysterious  
-Richard gets home and must choose between watching Bleach or Flute practice (Which will lead to a different instance of Act 2)
+Richard gets home and is nervous about the Summer Concert.
 
 **Act 2:**  
-Instance I:  
 Richard gets ready in the morning again.  
