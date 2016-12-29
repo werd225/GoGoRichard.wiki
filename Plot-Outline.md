@@ -1,3 +1,7 @@
+## **CHARACTERS:**
+
+**AKOHM:** Akohm is an immortal cosmic being who is the God of Chaos.
+
 ## **PROLOGUE:**
 
 **Episode 0: Visions of the Past**  
@@ -36,5 +40,4 @@ Keep it mysterious
 **Episode 9: The End - A New World**  
 Players are given a choice of endings
 
-## **EPILOGUE**
-
+## **ENDINGS**
