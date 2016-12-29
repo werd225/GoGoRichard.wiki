@@ -7,9 +7,9 @@
 ## **ACT I: LIFE**
 
 **Episode 1: The Ordinary World**  
-Establish the character of Richard  
-Begin with normality, slice of life elements  
-Introduce Akeem  
+Richard wakes up for his first day at his new school  
+Akeem and Richard meet at the lockers  
+
 
 **Episode 2: Call to Adventure**  
 Introduce Katherine and the Summer Concert  
