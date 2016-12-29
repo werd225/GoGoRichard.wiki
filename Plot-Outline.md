@@ -1,8 +1,10 @@
 ## **CHARACTERS:**
 
-**AKOHM:** Akohm is an immortal cosmic being and the God of Chaos.
+**AKOHM:** Akohm is an immortal cosmic being who was once worshipped as the God of Darkness and Chaos. He is the brother of Ra-Chard.
 
-## **PROLOGUE:**
+**RA-CHARD:** Ra-Chard is an immortal cosmic being who was once worshipped as the God of Light and Justice. He is the brother of Akohm. 
+
+## **PROLOGUE**
 
 **Episode 0: Visions of the Past**  
 10,000 Years BC  
