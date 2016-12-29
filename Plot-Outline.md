@@ -2,18 +2,7 @@
 
 ## **CHARACTERS:**
 
-**AKOHM:** 
-
-**RA-CHARD:**
-
-
-
 ## **PROLOGUE**
-
-**Episode 0: Visions of the Past**  
-10,000 Years BC  
-"What a weird dream!"  
-CORNY ANIME INTRO
 
 ## **ACT I: LIFE**
 
