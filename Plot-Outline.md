@@ -2,7 +2,7 @@
 
 ## **CHARACTERS:**
 
-**AKOHM:** Akohm is a powerful cosmic being who wishes to 
+**AKOHM:** 
 
 **RA-CHARD:**
 
