@@ -18,7 +18,7 @@ After class Katherine asks Richard if he wants to come "practice" with her but j
 The player must choose between a romance scene with Katherine or Reuben.  
 Akeem shows up after school as everyone is leaving and threatens Reuben for stealing his place in triple science.
 
-**Episode 3: Refusal of the Call & Meeting the Mentor**
+**Episode 3: Refusal of the Call & Meeting the Mentor**  
 On the way to school the next day Richard bumps into Katherine. They talk about Bleach.
 Everyone shows up to school except Reuben. Akeem said he told him he had to go back to New Zealand.  
 
