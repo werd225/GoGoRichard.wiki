@@ -13,6 +13,7 @@ Introduce Akeem
 
 **Episode 2: Call to Adventure**  
 Introduce Katherine and the Summer Concert  
+A comet passes overhead while the lads are playing Blocky 123
 
 **Episode 3: Refusal of the Call & Meeting the Mentor**
 
