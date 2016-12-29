@@ -1,11 +1,11 @@
-## **Prologue:**
+## **PROLOGUE:**
 
 **Episode 0: Visions of the Past**  
 10,000 Years BC  
 "What a weird dream!"  
 CORNY ANIME INTRO
 
-## **ACT 1: LIFE**
+## **ACT I: LIFE**
 
 **Episode 1: The Ordinary World**  
 Establish the character of Richard  
@@ -31,3 +31,8 @@ Keep it mysterious
 
 ## **ACT 3: REBIRTH**
 
+**Episode 8: Resurrection and Triumph**
+
+**Episode 9: A New World**
+
+## **Epilogue**
