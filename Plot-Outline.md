@@ -1,12 +1,10 @@
 ## SYNOPSIS
 
-Aeons ago, the Gods ruled over Mankind from Eden. Life on Earth was peaceful, that was until Akohm, God of Darkness and Chaos took the Flame of Eden, the power of knowledge and free will, and gave it to Humanity. Man turned away from the Gods, and Eden began to crumble. The Age of Gods had ended.
+12,000 years ago, a powerful cosmic entity known as **AKOHM** came to Earth and gave primeval man the power of knowledge. He returned in 3069 BC and ruled as a God-King Pharaoh of Ancient Egypt.
 
 ## **CHARACTERS:**
 
-**AKOHM:** Akohm is an immortal cosmic being who was once worshipped as the God of Darkness and Chaos. He is the brother of Ra-Chard.
-
-**RA-CHARD:** Ra-Chard is an immortal cosmic being who was once worshipped as the God of Light and Justice. He is the brother of Akohm. 
+**AKOHM:** Akohm is 
 
 ## **PROLOGUE**
 
