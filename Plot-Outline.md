@@ -1,1 +1,1 @@
-In the beginning, Father was alone.
+Lorem ipsum
