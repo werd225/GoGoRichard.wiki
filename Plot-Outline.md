@@ -1,6 +1,6 @@
 ## **Prologue:**
 
-**Episode 0: Visions of the Past**
+**Episode 0: Visions of the Past**  
 10,000 Years BC  
 "What a weird dream!"  
 CORNY ANIME INTRO
