@@ -33,6 +33,8 @@ Keep it mysterious
 
 **Episode 8: Resurrection and Triumph**
 
-**Episode 9: A New World**
+**Episode 9: The End - A New World**  
+Players are given a choice of endings
 
 ## **EPILOGUE**
+
