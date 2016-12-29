@@ -11,10 +11,8 @@ Establish the character of Richard
 Begin with normality, slice of life elements 
 
 **Episode 2: Call to Adventure**  
-Introduce Katherine and the Summer Concert
-Introduce Akeem  
-"I recognise his face, but I can't remember where from..."  
-Keep it mysterious  
+Introduce Katherine and the Summer Concert  
+Introduce Akeem
 
 **Episode 3: Refusal of the Call & Meeting the Mentor**
 
