@@ -1,6 +1,6 @@
 ## **CHARACTERS:**
 
-**AKOHM:** Akohm is an immortal cosmic being who is the God of Chaos.
+**AKOHM:** Akohm is an immortal cosmic being and the God of Chaos.
 
 ## **PROLOGUE:**
 
