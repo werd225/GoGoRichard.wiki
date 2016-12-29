@@ -1,17 +1,33 @@
-**Prologue:**  
+## **Prologue:**
+
+**Episode 0: Visions of the Past**
 10,000 Years BC  
 "What a weird dream!"  
 CORNY ANIME INTRO
 
-**Act 1:**  
+## **ACT 1: LIFE**
+
+**Episode 1: The Ordinary World**  
 Establish the character of Richard  
-Begin with normality, slice of life elements  
-Introduce Katherine and the Summer Concert - Call to Adventure  
+Begin with normality, slice of life elements 
+
+**Episode 2: Call to Adventure**  
+Introduce Katherine and the Summer Concert
 Introduce Akeem  
 "I recognise his face, but I can't remember where from..."  
 Keep it mysterious  
-Richard gets home and is nervous about the Summer Concert.
 
-**Act 2:**  
-Richard gets ready in the morning again.  
-Choice between 40/40 with the lads and Flute Practice with Katherine.
+**Episode 3: Refusal of the Call & Meeting the Mentor**
+
+**Episode 4: Crossing the Threshold**
+
+## **ACT 2: DEATH**
+
+**Episode 5: Allies, Enemies, Ordeals**
+
+**Episode 6: Descent into the Dragon's Lair**
+
+
+
+
+## **ACT 3: REBIRTH**
