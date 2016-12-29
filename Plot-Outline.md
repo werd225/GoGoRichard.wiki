@@ -21,7 +21,9 @@ After school, Akeem is ambushed by Polish Mobsters who try to stuff him into a b
 
 **Episode 3: Refusal of the Call & Meeting the Mentor**  
 On the way to school the next day Richard bumps into Katherine. They talk about Bleach.  
-
+During English class Richard daydreams of Katherine being like "oh you're so strong Richardo sama san" as he looks like the dude from bleach.  
+After school Akeem threatens Reuben for taking his place in triple science.  
+At home, Richard plays the flute and discovers his Pied Pier stand.
 
 **Episode 4: Crossing the Threshold**
 
