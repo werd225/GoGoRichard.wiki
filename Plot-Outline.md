@@ -2,6 +2,14 @@
 
 ## **CHARACTERS:**
 
+Akeem:  
+Stand Power: Blade™ Trinity
+
+Richard:  
+Stand Power: The Pied Piper
+
+
+
 ## **PROLOGUE**
 
 ## **ACT I: LIFE**
@@ -17,7 +25,7 @@ The group play 40/40 in the rain and they are struck by lightning but are miracu
 In Music class the Summer Concert is announced by the teacher. The teacher asks the new kid, Richard if he plays any instrument and Richard spergs out while giving an answer because Katherine is looking at him.  
 After class Katherine asks Richard if he wants to come "practice" with her but just as he is about to answer Reuben appears and asks if he wants to come practice one-on-one 40/40.  
 The player must choose between a romance scene with Katherine or Reuben.  
-After school, Akeem is ambushed by Polish Mobsters who try to stuff him into a bin but he discovers his powers and merks dem
+After school, Akeem is ambushed by Polish Mobsters who try to stuff him into a bin but he discovers his vampiric powers and names his stand Blade™ Trinity
 
 **Episode 3: Refusal of the Call & Meeting the Mentor**  
 On the way to school the next day Richard bumps into Katherine. They talk about Bleach.  
@@ -26,7 +34,8 @@ After school Akeem threatens Reuben for taking his place in triple science.
 At home, Richard plays the flute and discovers his Pied Pier stand because he hypnotises his cat.
 
 **Episode 4: Crossing the Threshold**  
-Everyone shows up to school except Reuben. Akeem says he told him he had to go back to New Zealand.
+Everyone shows up to school except Reuben. Akeem says he told him he had to go back to New Zealand.  
+
 
 ## **ACT 2: DEATH**
 
