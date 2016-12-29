@@ -2,4 +2,4 @@
 
 ## The Greatest Visual Novel Ever Made™
 
-![](http://i.imgur.com/8BFCm0y.png)
+![](https://raw.githubusercontent.com/werd225/GoGoRichard/master/akeemGioGio.png)
