@@ -1,10 +1,8 @@
 ## SYNOPSIS
 
-12,000 years ago, a powerful cosmic entity known as **AKOHM** came to Earth and gave primeval man the power of knowledge. He returned in 3069 BC in Ancient Egypt and began work on the God-Engine, a machine that would use the life force of humanity to 
-
 ## **CHARACTERS:**
 
-**AKOHM:** Akohm is 
+**AKOHM:** Akohm is the first incarnation
 
 ## **PROLOGUE**
 
