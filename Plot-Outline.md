@@ -26,6 +26,7 @@ After school Akeem threatens Reuben for taking his place in triple science.
 At home, Richard plays the flute and discovers his Pied Pier stand because he hypnotises his cat.
 
 **Episode 4: Crossing the Threshold**
+Everyone shows up to school except Reuben. Akeem says he told him he had to go back to New Zealand.
 
 ## **ACT 2: DEATH**
 
