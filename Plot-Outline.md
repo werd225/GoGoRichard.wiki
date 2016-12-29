@@ -1,6 +1,6 @@
 ## SYNOPSIS
 
-Aeons ago, the Gods ruled over Mankind from Eden. Life on Earth was peaceful, that was until Akohm, God of Darkness and Chaos took the Flame of Eden, the power of knowledge and free will, and gave it to Humanity. 
+Aeons ago, the Gods ruled over Mankind from Eden. Life on Earth was peaceful, that was until Akohm, God of Darkness and Chaos took the Flame of Eden, the power of knowledge and free will, and gave it to Humanity. Man turned away from the Gods, and Eden began to crumble. The Age of Gods had ended.
 
 ## **CHARACTERS:**
 
