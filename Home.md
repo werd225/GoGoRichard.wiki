@@ -1,4 +1,4 @@
-# Go! Go! Richard: My Bog Standard Life [行く！ 行く！ リチャード：マイ・ボグスタンダード・ライフ]
+# Go! Go! Richard: My Bog Standard Life
 
 ## The Greatest Visual Novel Ever Made™
 
