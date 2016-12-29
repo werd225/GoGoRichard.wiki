@@ -20,6 +20,9 @@ Stand Powers: Dungeon Master
 Alvaro:  
 Stand Powers: Mattress Man
 
+Luke:  
+Stand Powers: Fan Death
+
 ## **PROLOGUE**
 
 ## **ACT I: LIFE**
@@ -48,7 +51,7 @@ At home, Richard plays the flute and discovers his Pied Pier stand because he hy
 In the dead of night, Akeem ambushes Reuben. Akeem makes his intentions known and Reuben reveals that he has a stand with the ability to stop time, so Akeem would be able to do nothing to him. Akeem charges him and Reuben uses his stand Tie Me Kangaroo Down Sport to stop time. Reuben injures Akeem and time resumes. Akeem begins laughing maniacally and Reuben asks him what's so funny. Akeem reveals that he already threw Wesley Snipes hours before their confrontation. Wesley Snipes impales Reuben from behind before he has a chance to summon his stand. Akeem steals his stand.  
 Everyone shows up to school except Reuben. Akeem says he told him he had to go back to New Zealand.  
 Katherine asks Richard if he wants to go practice for the Summer Concert with her. He accepts and hypnotises her. Text comes up on the screen saying "SCENE MISSING".  
-Richard meets up with the gang with a big grin on his face. Suddenly, an army of Polish mobsters ambush the gang. Alvaro uses Mattress Man to block their gunfire. Daniel uses his stand Murder Cube to crush a few. A bullet hits Daniel and Liam activates Dungeon Master: Saving Throw. He gets a natural 20 and it is revealed that the bullet got caught in a hip flask Daniel kept in his breast pocket. Richard 
+Richard meets up with the gang with a big grin on his face. Suddenly, an army of Polish mobsters ambush the gang. Alvaro uses Mattress Man to block their gunfire. Daniel uses his stand Murder Cube to crush a few. A bullet hits Daniel and Liam activates Dungeon Master: Saving Throw. He gets a natural 20 and it is revealed that the bullet got caught in a hip flask Daniel kept in his breast pocket. 
 
 ## **ACT 2: DEATH**
 
