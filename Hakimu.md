@@ -12,4 +12,4 @@ Lorem ipsum
 
 ### **Abilities**
 
-Lorem ipsum
+- **Super Strength:**
