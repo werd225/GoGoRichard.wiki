@@ -1,4 +1,4 @@
-# **Riamu (リャム)**
+# **Riamu**
 
 Riamu is one of Hakimu's trusted bodyguards.
 
