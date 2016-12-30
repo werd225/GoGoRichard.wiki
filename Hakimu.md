@@ -16,4 +16,6 @@ Lorem ipsum
 
 - **Super Speed** - Also self explanatory
 
+- **Super Reflexes** - This is self explanatory too
+
 - **Vampirism** - The ability to feed on the soul of a target and absorb a defeated stand user's powers.
