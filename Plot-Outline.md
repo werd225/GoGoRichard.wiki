@@ -4,6 +4,9 @@
 
 **AKEEM:  
 「BLADE™」(FIRST FORM)  
+Appearance:  
+Abilities:  
+
 「BLADE™ 2」(SECOND FORM)  
 「BLADE™ TRINITY」 (THIRD FORM)  
 「BLADE™ TRINITY OVER HEAVEN」(FINAL FORM)**
