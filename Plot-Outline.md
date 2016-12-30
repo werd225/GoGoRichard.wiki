@@ -28,7 +28,7 @@ Stand Powers: Fan Death
 ## **ACT I: LIFE**
 
 **Episode 1: The Ordinary World**  
-Richard wakes up for his first day at his new school  
+Richard wakes up for his first day at his new school, he eats cheesy crumpets (his favourite) while the news reports a mysterious storm heading for West London.
 Akeem and Richard meet at the lockers  
 In Biology class the teacher talks about male sexual arousal while Richard stares across at this pretty girl named Katherine.
 Introduce Daniel, Reuben, etc. & 40/40  
