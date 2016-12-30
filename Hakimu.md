@@ -12,4 +12,6 @@ Lorem ipsum
 
 ### **Abilities**
 
-- **Super Strength:**
+- **Super Strength** - Self explanatory
+
+- **Super Speed** - Also self explanatory
