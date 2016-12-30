@@ -2,16 +2,9 @@
 
 ## **CHARACTERS:**
 
-Akeem:  
-Stand Powers:   
-FIRST FORM: The Fast and the Furious - star platinum but its vin diesel and the passive ability to absorb the abilities of defeated foes  
-SECOND FORM: 2 Fast 2 Furious - gained ability to create a shadow clone of The Fast and the Furious  
-THIRD FORM: The Fast and the Furious: Tokyo Drift - airbending  
-FOURTH FORM: Fast & Furious -  
-FIFTH FORM: Fast Five  
-SIXTH FORM: Fast & Furious 6  
-SEVENTH FORM: Furious 7  
-FINAL FORM: The Fate of the Furious
+**AKEEM:**  
+**Stand: 「BLADE™」[FIRST FORM] 「BLADE™ 2」(SECOND FORM) 「BLADE™ TRINITY」 (THIRD FORM) 「BLADE™ TRINITY OVER HEAVEN」(FINAL FORM)**
+
 
 Richard:  
 Stand Powers: The Pied Piper
