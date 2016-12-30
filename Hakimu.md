@@ -1,15 +1,15 @@
 ![](https://raw.githubusercontent.com/werd225/GoGoRichard/master/akeemGioGio.png)
 
-# Hakimu
+# **Hakimu**
 
 Hakimu is the primary antagonist of Go! Go! Richard: My Bog Standard Life.
 
-## Stand: Blade
+## **Stand: Blade**
 
-### Appearance
+### **Appearance**
 
 Lorem ipsum
 
-### Abilities
+### **Abilities**
 
 Lorem ipsum
