@@ -4,7 +4,7 @@
 
 Hakimu is the primary antagonist of Go! Go! Richard: My Bog Standard Life.
 
-## **Stand: Blade**
+## **Stand: Blade; Blade II; Blade Trinity; Blade Trinity Over Heaven**
 
 ### **Appearance**
 
