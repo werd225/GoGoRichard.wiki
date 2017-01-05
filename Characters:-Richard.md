@@ -2,7 +2,7 @@
 
 Richard is the primary protagonist of Go! Go! Richard: My Bog Standard Life.
 
-## **Stand: Lorem ipsum**
+## **Stand: Pied Piper**
 
 ### **Appearance**
 
@@ -10,4 +10,4 @@ Lorem ipsum
 
 ### **Abilities**
 
-- **Lorem ipsum** - Lorem ipsum
+- **Hypnotism** - Puts the target in a trance in which they obey his commands
