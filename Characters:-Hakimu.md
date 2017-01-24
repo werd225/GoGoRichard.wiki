@@ -4,7 +4,7 @@
 
 Hakimu is the primary antagonist of Go! Go! Richard: My Bog Standard Life.
 
-## **Stand: Blade; Blade II; Blade Trinity; Blade Trinity Over Heaven**
+## **Stand: Meme Magic**
 
 ### **Appearance**
 
@@ -12,10 +12,4 @@ Lorem ipsum
 
 ### **Abilities**
 
-- **Super Strength** - Self explanatory
-
-- **Super Speed** - Also self explanatory
-
-- **Super Reflexes** - This is self explanatory too
-
-- **Vampirism** - The ability to feed on the soul of a target and absorb a defeated stand user's powers.
+- **Alters Reality** - Can slightly alter the last 30 seconds of reality
