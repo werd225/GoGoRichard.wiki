@@ -20,6 +20,14 @@
 
 ### Akeemotep
 
+## Locations
+
+### Richard's Home
+
+### Hellthorne Academy, Tokyo
+
+### The Pharaoh's Tomb
+
 ## ACT I: LIFE
 
 Chapter 1: My Bog Standard Life
