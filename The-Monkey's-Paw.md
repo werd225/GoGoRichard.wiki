@@ -1,0 +1,1 @@
+Mummified monkey's paw that grants three wishes but at great cost. How will it play out in Richard's Bog Standard Life? Lost with time and forgotten or will it cause ripples at Hellthorne Academy!
