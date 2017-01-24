@@ -12,4 +12,4 @@ Lorem ipsum
 
 - **Hypnotism** - Puts the target in a trance in which they obey his commands
 
-- **Encore** - Some OP shit
+- **Encore** - Traps the target in a continuous loop of the last action they took for eternity
