@@ -1,4 +1,4 @@
-![](https://raw.githubusercontent.com/werd225/GoGoRichard/master/akeemGioGio.png)
+![](https://raw.githubusercontent.com/werd225/GoGoRichard/master/akeemgg.png)
 
 # **Hakimu**
 
