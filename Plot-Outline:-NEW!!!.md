@@ -30,7 +30,15 @@
 
 ## ACT I: LIFE
 
+Prologue: Prophecies
+
+7,992 Years BC. 
+
+2,992 Years BC.
+
 Chapter 1: My Bog Standard Life
+
+2008 AD. Tokyo, Japan. Richard is the latest transfer student to Hellthorne Academy, a school for "gifted" children.
 
 Chapter 2: Call to Adventure
 
