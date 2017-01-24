@@ -11,3 +11,5 @@ Lorem ipsum
 ### **Abilities**
 
 - **Hypnotism** - Puts the target in a trance in which they obey his commands
+
+- **Encore** - Some OP shit
