@@ -2,23 +2,43 @@
 
 ### Richard
 
+Stand: Pied Piper
+
 ### Hakimu
+
+Stand: Meme Magic
 
 ### Daniel-san
 
+Stand: 
+
 ### Ruke
+
+Stand: Fan Death
 
 ### The Polish Mobsters
 
+Stand: Shadow Clones
+
 ### Siduni
+
+Stand: Soy Boy
 
 ### Riamu
 
+Stand: Dungeon Master
+
 ### Aruvaro
+
+Stand: Mattress Man
 
 ### Reuben
 
+Stand: Tie Me Kangaroo Down Sport
+
 ### Akeemotep
+
+Stand: 
 
 ## Locations
 
@@ -32,9 +52,7 @@
 
 Prologue: Prophecies
 
-7,992 Years BC. 
 
-2,992 Years BC.
 
 Chapter 1: My Bog Standard Life
 
