@@ -2,7 +2,11 @@
 
 ### Richard
 
-Stand: Pied Piper
+Stand: Balls of Fury
+
+Appearance: Christopher Walken, as seen in Balls of Fury
+
+Ability: To fire multiple flaming ping pong ball projectiles at high speeds, ability to deflect projectiles such as bullets, supreme reflexes.
 
 ### Hakimu
 
@@ -14,7 +18,11 @@ Stand:
 
 ### Ruke
 
-Stand: Fan Death
+Stand: Oldboy
+
+Appearance: Oh Dae-su, with overgrown hair, shown as a spectral vision.
+
+Ability: When activated, Oldboy's target has their memory wiped and they are trapped within a 5 metre radius. The longer they stay under control of the stand, the more memories are permanently lost, until the target is practically a husk. If the target realises their identity, the effect of the stand is broken. If the target is told their identity by another person, the effect of the stand is broken, making Oldboy most effective when the target is isolated.
 
 ### The Polish Mobsters
 
@@ -56,7 +64,7 @@ Prologue: Prophecies
 
 Chapter 1: My Bog Standard Life
 
-2008 AD. Tokyo, Japan. Richard is the latest transfer student to Hellthorne Academy, a school for "gifted" children.
+2069 - Tokyo, Japan. Richard is a transfer student to Hellthorne Academy - 
 
 Chapter 2: Call to Adventure
 
