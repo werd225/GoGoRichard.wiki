@@ -48,7 +48,11 @@ Ability: When activated, if the target is looking directly into the lens of the 
 
 ### Riamu
 
-Stand: Dungeon Master
+Stand: Twin Peaks, Fire Walk With Me
+
+Appearance: Evil Dale Cooper
+
+Ability: When activated, the target of the stand is split into two bodies, one with all the good and innocent intentions in it, and one with all the evil and selfish intentions in it. Any damage done to one of the bodies damages the other. The two bodies coming in contact with eachother breaks the effect of the stand and the target becomes one whole person again.
 
 ### Aruvaro
 
