@@ -48,7 +48,7 @@ Ability: When activated, if the target is looking directly into the lens of the 
 
 ### Riamu
 
-Stand: Twin Peaks, Fire Walk With Me
+Stand: Twin Peaks: Fire Walk With Me
 
 Appearance: Evil Dale Cooper
 
