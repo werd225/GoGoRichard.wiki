@@ -18,7 +18,11 @@ Ability: Kazaam fires powerful sonic waves out of his boombox, deafening and exe
 
 ### Daniel-san
 
-Stand: 
+Stand: Full Metal Jacket
+
+Appearance: A stylised pseudo-vietnam-era military uniform that covers the user.
+
+Ability: Protects the user from harm.
 
 ### Ruke
 
