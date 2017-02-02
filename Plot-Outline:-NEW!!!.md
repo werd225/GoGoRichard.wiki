@@ -34,11 +34,17 @@ Ability: When activated, Oldboy's target has their memory wiped and they are tra
 
 ### The Polish Mobsters
 
-Stand: Shadow Clones
+Stand: Ashes and Diamonds
+
+Ability: The Polish Mobsters 
 
 ### Siduni
 
-Stand: Soy Boy
+Stand: Super 8
+
+Appearance: A Super 8 Camera
+
+Ability: When activated, if the target is looking directly into the lens of the camera, they are transported to a pocket dimension where Sid is Literally God.
 
 ### Riamu
 
