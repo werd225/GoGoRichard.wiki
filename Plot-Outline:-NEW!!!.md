@@ -10,7 +10,11 @@ Ability: To fire multiple flaming ping pong ball projectiles at high speeds, abi
 
 ### Hakimu
 
-Stand: Meme Magic
+Stand: Kazaam
+
+Appearance: Kazaam
+
+Ability: Kazaam fires powerful sonic waves out of his boombox, deafening and exerting physical force on targets.
 
 ### Daniel-san
 
